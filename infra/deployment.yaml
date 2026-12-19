@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: telemetry
+  namespace: gitops21
+  labels:
+    app: telemetry
+    org.bstu.course: RSIOT
+    org.bstu.variant: "21"
+    org.bstu.slug: 230239-v21
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: telemetry
+  template:
+    metadata:
+      labels:
+        app: telemetry
+    org.bstu.course: RSIOT
+    org.bstu.variant: "21"
+    org.bstu.slug: 230239-v21
+    spec:
+      containers:
+        - name: telemetry
+          image: ghcr.io/markosovets/telemetry:init
+          ports:
+            - containerPort: 8101
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8101

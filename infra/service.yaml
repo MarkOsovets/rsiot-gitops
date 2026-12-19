@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: telemetry
+  namespace: gitops21
+  labels:
+    app: telemetry
+    org.bstu.course: RSIOT
+    org.bstu.variant: "21"
+    org.bstu.slug: 230239-v21
+spec:
+  type: ClusterIP
+  selector:
+    app: telemetry
+  ports:
+    - name: http
+      port: 8101
+      targetPort: 8101
