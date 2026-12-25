@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: telemetry
-          image: ghcr.io/markosovets/telemetry:init
+          image: ghcr.io/markosovets/telemetry:74cf776b1f20b031282555c35e34da906763b8e3
           ports:
             - containerPort: 8101
           readinessProbe:
