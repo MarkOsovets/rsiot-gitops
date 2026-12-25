@@ -17,13 +17,13 @@ spec:
     metadata:
       labels:
         app: telemetry
-    org.bstu.course: RSIOT
-    org.bstu.variant: "21"
-    org.bstu.slug: 230239-v21
+        org.bstu.course: RSIOT
+        org.bstu.variant: "21"
+        org.bstu.slug: 230239-v21
     spec:
       containers:
         - name: telemetry
-          image: ghcr.io/markosovets/telemetry:104a913d4245f6faf43c7c105a1a30baf1a4f01d
+          image: ghcr.io/markosovets/telemetry:init
           ports:
             - containerPort: 8101
           readinessProbe:
