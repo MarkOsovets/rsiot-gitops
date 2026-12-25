@@ -1,0 +1,7 @@
+﻿kubernetes_namespace.stand: Refreshing state... [id=gitops21]
+kubernetes_config_map.variant: Refreshing state... [id=gitops21/variant-config]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

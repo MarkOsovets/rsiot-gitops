@@ -1,7 +1,7 @@
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
 
-VERSION = "v1"
+VERSION = "v2"
 PORT = 8101
 
 

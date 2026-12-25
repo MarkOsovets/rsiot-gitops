@@ -1,0 +1,59 @@
+﻿
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # kubernetes_config_map.variant will be created
+  + resource "kubernetes_config_map" "variant" {
+      + data = {
+          + "app"      = "telemetry"
+          + "port"     = "8101"
+          + "replicas" = "2"
+          + "tool"     = "terraform"
+          + "variant"  = "21"
+        }
+      + id   = (known after apply)
+
+      + metadata {
+          + generation       = (known after apply)
+          + labels           = {
+              + "org.bstu.course"  = "RSIOT"
+              + "org.bstu.slug"    = "230239-v21"
+              + "org.bstu.variant" = "21"
+            }
+          + name             = "variant-config"
+          + namespace        = "gitops21"
+          + resource_version = (known after apply)
+          + uid              = (known after apply)
+        }
+    }
+
+  # kubernetes_namespace.stand will be created
+  + resource "kubernetes_namespace" "stand" {
+      + id                               = (known after apply)
+      + wait_for_default_service_account = false
+
+      + metadata {
+          + generation       = (known after apply)
+          + labels           = {
+              + "org.bstu.course"  = "RSIOT"
+              + "org.bstu.slug"    = "230239-v21"
+              + "org.bstu.variant" = "21"
+            }
+          + name             = "gitops21"
+          + resource_version = (known after apply)
+          + uid              = (known after apply)
+        }
+    }
+
+Plan: 2 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + namespace = "gitops21"
+
+─────────────────────────────────────────────────────────────────────────────
+
+Note: You didn't use the -out option to save this plan, so Terraform can't
+guarantee to take exactly these actions if you run "terraform apply" now.
