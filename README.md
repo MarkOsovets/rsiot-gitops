@@ -6,7 +6,7 @@
 * Дата: `2026-12-19`
 * ОС: Windows 11
 * Инструмент IaC: **terraform**
-* Версии: Docker 28.4.0, kubectl `<ЗАПОЛНИТЬ>`, kind `<ЗАПОЛНИТЬ>`, terraform `<ЗАПОЛНИТЬ>`
+* Версии: Docker 29.10.2, kubectl `v1.36.1`, kind `v0.33.0`, terraform `v1.17.3`
 * Рабочий репозиторий: https://github.com/MarkOsovets/rsiot-gitops
 
 Параметры варианта: app=telemetry, ns=gitops21, port=8101, replicas=2.
